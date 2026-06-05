@@ -1,0 +1,225 @@
+/* Base cards layout */
+.event-card{
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.event-card:hover {
+    box-shadow: 0 7px 4px 0 rgba(0, 0, 0, 0.25);
+}
+.event-card-img{
+    max-height: 350px;
+    width: 100%;
+    object-fit: cover;
+}
+.event-card-body{
+    border-top: 2px solid;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.card-btn{
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 50%;
+}
+.card-btn i{
+    font-size: 40px;
+}
+.event-name{
+    font-size: 25px;
+    font-weight: 600
+}
+.card-category i {
+    font-size: 25px;
+}
+.card-category span {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Base card slider */
+.slider-row {
+    display: none;
+}
+.slider-row.active {
+    display: flex;
+}
+.slider-prev, .slider-next {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    border-radius: 50%;
+    display: flex;
+    cursor: pointer;
+}
+.slider-prev i, .slider-next i{
+    font-size: 80px;
+}
+.slider-dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    opacity: 70%;
+    cursor: pointer;
+}
+.slider-dot.active {
+    opacity: 100%;
+}
+
+/* Mobile version */
+@media (max-width: 1200px) {
+
+    .slider-prev,
+    .slider-next,
+    .slider-dot {
+        display: none;
+    }
+
+    .card-slider {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .slider-row {
+        display: flex;
+        flex-shrink: 0;
+        gap: 1rem;
+    }
+
+    .slider-row .col-12 {
+        width: 50vw;
+        flex-shrink: 0;
+        scroll-snap-align: start;
+    }
+}
+
+/* Home slider colors */
+.home-slider .slider-prev, .home-slider .slider-next {
+    background-color: #EA7B7B;
+    border: 2px solid #EA7B7B;
+}
+.home-slider .slider-prev i, .home-slider .slider-next i {
+    color: white;
+}
+.home-slider .slider-prev:hover, .home-slider .slider-next:hover {
+    background-color: #911F27;
+    border-color: #911F27;
+}
+.home-slider .slider-dot {
+    background-color: #EA7B7B;
+}
+.home-slider .slider-dot.active {
+    background-color: #911F27;
+}
+
+/* Home Jazz event card */
+.jazz-card{
+    background-color: #96C5A4;
+    border: 2px solid #2F4639;
+}
+.jazz-card-text{
+    color: #2F4639;
+}
+.jazz-card-btn {
+    border: 2px solid #2F4639;
+}
+.jazz-card-btn i {
+    color: #2F4639;
+}
+.jazz-card:hover .jazz-card-btn {
+    background-color: #2F4639;
+}
+.jazz-card:hover .jazz-card-btn i{
+    color: #96C5A4;
+}
+
+/* Home dance event card */
+.dance-card{
+    background-color: #1D3C50;
+    border: 2px solid #1D3C50;
+}
+.dance-card-text{
+    color: #C6E0F2;
+}
+.dance-card-btn {
+    border: 2px solid #C6E0F2;
+}
+.dance-card-btn i {
+    color: #C6E0F2;
+}
+.dance-card:hover .dance-card-btn {
+    background-color: #C6E0F2;
+}
+.dance-card:hover .dance-card-btn i{
+    color: #1D3C50;
+}
+
+/* Home yummy event card */
+.yummy-card{
+    background-color: #707070;
+    border: 2px solid black;
+}
+.yummy-card-text{
+    color: white;
+}
+.yummy-card-btn {
+    border: 2px solid white;
+}
+.yummy-card-btn i {
+    color: white;
+}
+.yummy-card:hover .yummy-card-btn {
+    background-color: white;
+}
+.yummy-card:hover .yummy-card-btn i{
+    color: #707070;
+}
+
+/* Home history event card */
+.history-card{
+    background-color: #A6B1E1;
+    border: 2px solid #113F67;
+}
+.history-card-text{
+    color: #113F67;
+}
+.history-card-btn {
+    border: 2px solid #113F67;
+}
+.history-card-btn i {
+    color: #113F67;
+}
+.history-card:hover .history-card-btn {
+    background-color: #113F67;
+}
+.history-card:hover .history-card-btn i{
+    color: #A6B1E1;
+}
+
+/* Home stories event card */
+.stories-card{
+    background-color: #A388C8;
+    border: 2px solid #281946;
+}
+.stories-card-text{
+    color: #281946;
+}
+.stories-card-btn {
+    border: 2px solid #281946;
+}
+.stories-card-btn i {
+    color: #281946;
+}
+.stories-card:hover .stories-card-btn {
+    background-color: #281946;
+}
+.stories-card:hover .stories-card-btn i{
+    color: #A388C8;
+}

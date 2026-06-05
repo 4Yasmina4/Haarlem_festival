@@ -1,0 +1,94 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+
+/* Navbar & footer kleur voor shoppingCart pagina */
+.header, #footer {
+    background-color: #FFCCCC;
+}
+
+.footer-top-bar {
+    background-color: #911F27;
+}
+
+.social-icon {
+    background-color: #911F27;
+}
+
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    background-color: #911F27;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* social media icons */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    background-color: #911F27;
+    font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #911F27;
+    color: inherit;
+}
+
+.social-link-text {
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #911F27;
+    text-decoration: underline;
+    text-decoration-color: #911F27;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+#phoneNumber {
+    text-decoration: none;
+}
+
+/* Tabel winkelwagen */
+table.table > thead.shopping-cart-thead > tr > th {
+    background-color: #911F27;
+    color: white;
+}
+
+.navbar .shopping-nav{
+    border-radius: 10px;
+    background-color: white;
+    color: white;
+}
+
+.navbar .shopping-nav:hover{
+    background-color: rgb(184, 91, 97);
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #911F27;
+}
+
+/* Titel */
+.shopping-cart-title {
+    color: #911F27;
+}

@@ -1,0 +1,93 @@
+/* Event locatie kaarten */
+.event-locations-section {
+    border-top: 10px solid #B73E3E;
+    border-bottom: 10px solid #B73E3E;
+    background-color: #FFF8F5;
+    display: flex;
+    height: auto;
+    padding: 30px 56px 7px 56px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 31px;
+    align-self: stretch;
+}
+
+.locations-map-section {
+    display: none;
+}
+
+.locations-map-section.active {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.locations-map {
+    width: 1209px;
+    height: 837px;
+    border: 2px solid #911F27;
+    object-fit: cover;
+    margin-top: 35px;
+    margin-bottom: 40px;
+}
+
+/* Event locatie filter */
+.locations-filter-btn {
+    background-color: #FFCCCC;
+    color: #911F27;
+    border: 1px solid #911F27;
+    font-size: 25px;
+}
+
+.locations-filter-btn.active {
+    background-color: #911F27;
+    color: white;
+    border: 1px solid #FFCCCC;
+}
+
+.locations-filter-btn:hover {
+    background-color: #911F27;
+    color: white;
+    border: 1px solid #FFCCCC;
+}
+
+/* Locatie lijst met adressen */
+.event-locations-list {
+    width: auto;
+    max-width: 600px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.event-locations-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.event-locations-list-name {
+    font-size: 25px;
+    margin-top: 35px;
+}
+
+.event-locations-list-address {
+    font-size: 25px;
+    margin-top: 0;
+}
+
+/* Nummer bolletje */
+.event-locations-list-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 25px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #911F27;
+    color: white;
+    font-size: 25px;
+    margin-top: 35px;
+}

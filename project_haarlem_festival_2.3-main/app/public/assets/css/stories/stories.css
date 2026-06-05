@@ -1,0 +1,121 @@
+
+/* text */
+.hero-title{
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #A388C8;
+}
+h2, h3{
+    color: #3B2961;
+}
+/* navbar */
+.header, #footer {
+    background-color: #F5EDF7;
+}
+.stories-nav{
+    border-radius: 10px;
+    background-color: #715DA6;
+    color: white;
+}
+.navbar .nav-link.stories-nav:hover{
+    background-color: #a388c3;
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #715DA6;
+}
+.navbar-collapse {
+    background-color: #F5EDF7;
+}
+/* header */
+.header-hero {
+    width: 100%;
+    background: linear-gradient(6deg, #715DA6 5.22%, #3B2961 87.08%);
+}
+/* Hero image */
+.hero-images img{
+    width: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 300ms;
+}
+.hero-images img.active{
+    opacity: 1;
+}
+/* hero schedule button */
+.hero-btn{
+    width: 473px;
+    height: 100px;
+    padding: 23px 46px 18px 31px;
+    border-radius: 20px;
+    border: 1.2px solid #3B2961;
+    background: #715DA6;
+    font-size: 35px; 
+    color: white;
+}
+.hero-btn i{
+    font-size: 35px;
+}
+.hero-btn:hover {
+    background: white;
+    color: #715DA6;
+    border: 1.2px solid #3B2961;
+}
+
+/* Lijn boven de breadcrumbs */
+.breadcrumb-line {
+    width: 100%;
+    height: 60px;
+    background-color: #A388C8;
+}
+/* Breadcrumb */
+.breadcrumb-nav .breadcrumb {
+    padding: 0;
+    margin-bottom: 20px;
+}
+.breadcrumb-item a {
+    color: black;
+}
+.breadcrumb-item.active {
+    color: #6A6A6A;
+    text-decoration: none;
+}
+
+/* Intro */
+.intro-section {
+    display: flex;
+    padding: 35px 6px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F5EDF7;
+    border-top: 11px solid #A388C8;
+    border-bottom: 11px solid #A388C8;
+}
+.intro-text {
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+}
+h4.intro-text {
+    font-size: 25px;
+}
+/* Footer */
+.footer-top-bar {
+    background-color: #A388C8;
+}
+/* social media icons */
+.social-icon {
+    background-color: #3B2961;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #3B2961;
+    color: inherit;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #715DA6;
+    text-decoration: underline;
+    text-decoration-color: #715DA6;
+}
+

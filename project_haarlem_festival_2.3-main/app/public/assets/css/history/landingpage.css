@@ -1,0 +1,392 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    font-size: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Subkopjes */
+.subheading-black {
+    color: black;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+/* Info section */
+.info-section {
+    background: #A6B1E1;
+    width: 100%;
+    height: 350px;
+    gap: 364px;
+}
+
+/* Containers */
+.info-section > div {
+    padding-top: 73px;
+}
+
+/* Knoppen */
+.ghost-white-button {
+    background-color: #E7EAF6;
+    color: #113F67;
+    border: 1px solid #113F67;
+    border-radius: 8px;
+    width: 224px;
+    height: 70px;
+    font-size: 20px;
+}
+
+.ghost-white-button:hover {
+    color: white;
+    text-decoration: underline;
+    background-color: #113F67;
+}
+
+.ghost-white-button:active {
+    color: white;
+    text-decoration: underline;
+    background-color: #092946;
+}
+
+.introduction-title, .introduction-text {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.introduction-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Monument kaart */
+.monument-card, .event-card {
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #38598B;
+    background-color: #E7EAF6;
+}
+
+/* Monument kaart afbeelding */
+.event-card-img {
+    width: 100%;
+    height: 269px;
+    aspect-ratio: 432 / 269;
+    border-radius: 8px;
+    border: 2px solid #38598B;
+    object-fit: cover;
+}
+
+/* Border boven kaart inhoud verwijderen */
+.monument-card .event-card-body {
+    border-top: none;
+}
+
+/* History card slider knoppen */
+.history-card-slider .slider-previous,
+.history-card-slider .slider-next {
+    background-color: #38598B;
+    border: none;
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.history-card-slider .slider-previous i,
+.history-card-slider .slider-next i {
+    color: white;
+    font-size: 80px;
+}
+
+.history-card-slider .slider-previous:active,
+.history-card-slider .slider-next:active {
+    background-color: #092946;
+}
+
+.history-card-slider .slider-previous:hover,
+.history-card-slider .slider-next:hover {
+    background-color: #113F67;
+}
+
+.history-card-slider .slider-previous:hover i,
+.history-card-slider .slider-next:hover i {
+    color: white;
+}
+
+.history-card-slider .slider-previous:disabled,
+.history-card-slider .slider-next:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* History card slider stippen */
+.history-card-slider .slider-dot {
+    background-color: #38598B;
+    opacity: 0.4;
+    border: none;
+}
+
+.history-card-slider .slider-dot.active {
+    background-color: #38598B;
+    opacity: 1;
+}
+
+/* Learn more knop */
+.monument-learn-more-btn, .event-explore-more-btn {
+    background-color: #38598B;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    width: 179.482px;
+    height: 59px;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: -0.6px;
+}
+
+.monument-learn-more-btn:hover, .event-explore-more-btn:hover {
+    background-color: #113F67;
+    color: white;
+    border-radius: 8px;
+    text-decoration: underline;
+    text-decoration-color: white;
+}
+
+.monument-learn-more-btn:active, .event-explore-more-btn:active {
+    background-color: #092946;
+    border-radius: 8px;
+}
+
+/* Tour informatie sectie */
+.tour-information-section {
+    background: #A6B1E1;
+    width: 100%;
+    padding: 10px 85px 40px 85px;
+}
+
+.tour-information-section p {
+    font-size: 20px;
+}
+
+.tour-information-section .left-col,
+.walking-route-section .left-col {
+    width: 637px;
+}
+
+.tour-information-section .right-col,
+.walking-route-section .right-col {
+    width: 608px;
+}
+
+/* Tour informatie kaart */
+.tour-information-card {
+    width: 637px;
+    height: 489px;
+    border-radius: 8px;
+    border: 1px solid #38598B;
+    background-color: #E7EAF6;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+/* Tour informatie kaart titel */
+.tour-information-card-title {
+    color: #113F67;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+/* Tour informatie lijst */
+.tour-information-list {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.tour-information-list li {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+/* Extra opmerking */
+.tour-information-note {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* View Schedule knop */
+.tour-schedule-btn {
+    width: 180px;
+    height: 59px;
+    border-radius: 8px;
+    background-color: #38598B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.tour-schedule-btn:hover {
+    background-color: #113F67;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: white;
+}
+
+.tour-schedule-btn:active {
+    background-color: #092946;
+    color: white;
+}
+
+/* Afbeelding kaarten */
+.info-card {
+    width: 608px;
+    height: 489px;
+    border-radius: 8px;
+    border: 1px solid #38598B;
+    background-color: #E7EAF6;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Afbeelding in kaart */
+.info-card-img {
+    width: 544px;
+    height: 419.453px;
+    border-radius: 8px;
+    border: 1px solid #38598B;
+    object-fit: cover;
+}
+
+.walking-route-section {
+    padding-left: 85px;
+    padding-right: 85px;
+}
+
+/* Kaart lijst met adressen monumenten */
+.venues-card {
+    width: 608px;
+    background-color: #E7EAF6;
+    border: 1px solid #38598B;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.venues-card .venues-title {
+    color: #113F67;
+    margin-bottom: 12px;
+    font-size: 30px;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+.venues-card .venues-list {
+    margin-top: 0; 
+    padding-left: 0; 
+    list-style: none; 
+}
+
+.venue-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.venue-number {
+    width: 25px;
+    height: 25px;
+    background-color: #113F67;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.venue-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.venue-name {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.venue-location {
+    font-size: 20px;
+    color: #333;
+}
+
+/* Ontdek meer evenementen kaarten */
+.explore-more-events-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.event-col {
+    width: 480px; 
+    flex: 0 0 480px;
+    max-width: 480px;
+}
+
+.event-card-body{
+    border-top: none;
+}
+
+/* Prijsinformatie sectie */
+.price-information-section{
+    background-color: #A6B1E1;
+    color: white;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.price-card {
+    width: 500px;
+    background-color: #E7EAF6;
+    border: 2px solid #38598B;
+    border-radius: 8px;
+    padding: 24px;
+    color: black;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.price-card-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #113F67;
+    margin-bottom: 16px;
+}
+
+.price-card-list {
+    list-style: disc;
+    padding-left: 20px;
+    font-size: 20px;
+}
+
+.price-card-list li {
+    margin-bottom: 8px;
+}

@@ -1,0 +1,93 @@
+/* navbar */
+.header, #footer {
+    background-color: #E8DCCF;
+}
+.personalProgram-nav{
+    border-radius: 10px;
+    background-color: #4A2E1A;
+    color: white;
+}
+.navbar .nav-link.home-nav:hover{
+    background-color: #a3835f;
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #4A2E1A;
+}
+.navbar-collapse {
+    background-color: #E8DCCF;
+}
+/* header */
+.header-hero {
+    width: 100%;
+    background-color: #4A2E1A;
+}
+/* card */
+.ticket-icon {
+    font-size: 193px;
+    opacity: 50%;
+}
+.session-img {
+    width: 263px;
+    height: 180px;
+    object-fit: cover;
+}
+.eventName{
+    font-size: 32px;
+}
+.date-block {
+    min-width: 45px;
+}
+.bi-geo-alt, .bi-clock{
+    font-size: 25px;
+}
+.purchased-badge {
+    background-color: #98C0EE;
+    border: solid 1.5px #1F4EA5;
+    color: #333;
+    font-weight: 500;
+}
+.more-info-link {
+    text-decoration: underline;
+    color: #333;
+}
+.more-info-link:hover {
+    text-decoration: underline;
+    color: #847061;
+}
+.card-text-medium{
+    font-size: 20px;
+}
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    background-color: #847061;
+    width: 100%;
+    margin: 0 auto;
+}
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #4A2E1A;
+    color: inherit;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #847061;
+    text-decoration: underline;
+    text-decoration-color: #847061;
+}
+/* social media icons */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    background-color: #4A2E1A;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,110 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+* {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+h1, h2, h3 {
+    font-family: 'Koulen', sans-serif;
+}
+h1{
+    font-size: 74px;
+}
+h2{
+    font-size: 60px;
+}
+h3{
+    font-size: 50px;
+}
+main {
+    flex: 1;
+}
+
+/* navbar */
+.header{
+    position: relative;
+    z-index: 1000;
+}
+.nav-link{
+    color: black; 
+}
+.flag-icon{
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 48px;
+    border: 1px solid #9C9C9C;
+    background: lightgray 50% / cover no-repeat;
+}
+.navbar-collapse {
+    z-index: 1000;
+    padding: 20px;
+}
+.navbar-nav .nav-item {
+    padding: 0 10px;
+}
+
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* social media icons */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.social-link-text {
+    transition: color 0.3s ease;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+#phoneNumber {
+    text-decoration: none;
+}
+/* pfp preview */
+.preview {
+    max-width: 150px;
+    max-height: 150px;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Winkelwagen ticket teller */
+.shopping-nav .cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #911F27;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 700;
+}

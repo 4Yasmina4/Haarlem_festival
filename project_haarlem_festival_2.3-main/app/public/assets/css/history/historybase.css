@@ -1,0 +1,200 @@
+/* Algemeen */
+* {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+
+/* Navbar */
+.header {
+    background-color: #A6B1E1;
+}
+
+.navbar-collapse {
+    background-color: #A6B1E1;
+}
+
+.navbar .nav-link {
+    color: black;
+}
+
+.navbar .nav-link:hover {
+    color: black;
+    opacity: 0.7;
+}
+
+/* History nav-item blokje */
+.history-nav {
+    border-radius: 8px;
+    background-color: #E7EAF6;
+    color: black;
+    text-decoration: underline;
+}
+
+.navbar .nav-link.history-nav:hover {
+    background-color: #113F67;
+    color: white;
+}
+
+/* Winkelwagen icoon */
+.cart-icon {
+    color: black;
+}
+
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    background-color: #38597B;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#footer {
+    background-color: #A6B1E1;
+}
+
+/* Social media iconen */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    background-color: #113F67;
+    font-size: 1.2rem;
+}
+
+.social-icon i {
+    color: white;
+}
+
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #113F67;
+    color: inherit;
+}
+
+.social-link-text {
+    transition: color 0.3s ease;
+    text-decoration: underline;
+    text-decoration-color: black;
+}
+
+.footer-links a:hover .social-link-text {
+    color: #38597B;
+    text-decoration: underline;
+    text-decoration-color: #38597B;
+}
+
+#contact-container .social-link-text {
+    text-decoration: none;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+/* Herbruikbare css style voor meerdere pagina's */
+/* Hero afbeelding */
+.hero {
+    width: 100%;
+}
+
+.hero-image {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+}
+
+/* titel kopje */
+.text-yale-blue {
+    color: #113F67;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.title-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 37px; 
+    margin-top: 60px; 
+    margin-bottom: 60px;
+}
+
+.title-line {
+    width: 400px;
+    height: 2px;
+    background-color: #424874;
+}
+
+.title-wrapper .breadcrumb-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: auto;
+}
+
+.breadcrumb-wrapper {
+    position: relative;
+}
+
+.breadcrumb-wrapper nav {
+    margin-top: 20px;
+}
+
+.breadcrumb-wrapper .title-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+.detail-intro-title {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 16px;
+    font-size: 36px;
+}
+
+.detail-intro-text {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 20px;
+    text-align: left;
+    max-width: 610px;
+    margin: 0 auto;
+}
+
+.breadcrumb-item a {
+    color: #113F67;
+}
+
+.breadcrumb-item.active {
+    color: #38598B;
+}
+
+.breadcrumb-nav {
+    margin-top: 12px;
+}
+
+.title-wrapper > div .title-line {
+    margin-top: 20px;
+}
+
+.title-wrapper .text-yale-blue,
+.title-wrapper > .title-line {
+    margin-top: -30px;
+}

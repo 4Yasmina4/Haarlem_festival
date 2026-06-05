@@ -1,0 +1,114 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* navbar */
+.header{
+    position: relative;
+    z-index: 1000;
+}
+.nav-link{
+    color: black; 
+}
+.flag-icon{
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 48px;
+    border: 1px solid #9C9C9C;
+    background: lightgray 50% / cover no-repeat;
+}
+.navbar-collapse {
+    background-color: #FFE299;
+    z-index: 1000;
+    padding: 20px;
+}
+.navbar-nav .nav-item {
+    padding: 0 10px;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+/* navbar */
+.header, #footer {
+    background-color: #FFE299;
+}
+.navbar .nav-link.jazz-nav{
+    border-radius: 10px;
+    background-color: #CA3F3F;
+    color: white;
+}
+
+.navbar .nav-link.jazz-nav:hover{
+    background-color: #dc7575;
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #CA3F3F;
+}
+.vr{
+    width: 2px;
+    height: 48px;
+}
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    background-color: #CA3F3F;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* social media icons */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    background-color: #CA3F3F;
+    font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #CA3F3F;
+    color: inherit;
+}
+
+.social-link-text {
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #CA3F3F;
+    text-decoration: underline;
+    text-decoration-color: #CA3F3F;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+#phoneNumber {
+    text-decoration: none;
+}

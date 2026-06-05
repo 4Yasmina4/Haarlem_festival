@@ -1,0 +1,176 @@
+/* Tour schema sectie */
+.tour-schedule-section {
+    background-color: #A6B1E1;
+    padding: 30px 30px;
+}
+
+/* Binnenste container */
+.tour-schedule-container {
+    background-color: #E7EAF6;
+    padding: 40px;
+}
+
+.tour-schedule-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #38598B;
+    margin-bottom: 24px; 
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+
+/* Dag filter knoppen */
+.day-filter {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.day-filter-btn {
+    width: 200px;
+    height: 56px;
+    border-radius: 8px;
+    border: 2px solid #38598B;
+    background: #38598B;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.day-filter-btn.active {
+    background: #A6B1E1;
+    color: black;
+    text-decoration: underline;
+}
+
+.day-filter-btn:hover:not(.active) {
+    background: #113F67;
+    color: white;
+    text-decoration: underline;
+}
+
+.day-section {
+    display: none;
+}
+
+.day-section.active {
+    display: block;
+}
+
+/* Tabel header met startlocatie */
+.schedule-header {
+    height: 72px;
+    border-radius: 8px 8px 0 0;
+    background: #38598B;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* Schema rij */
+.schedule-row {
+    display: flex;
+    min-height: 440px;
+}
+
+/* Linkerkant tijdslot */
+.schedule-time {
+    min-width: 170px;
+    min-height: 200px;
+    background: #38598B;
+    color: white;
+    border-bottom: 2px solid #A6B1E1;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Rechterkant tour kaarten blok */
+.schedule-cards {
+    flex: 1;
+    min-height: 438px;
+    background: #A6B1E1;
+    border-bottom: 2px solid #38598B;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 24px;
+}
+
+/* Tour kaart */
+.tour-card {
+    width: 430px;
+    min-height: 350px;
+    border-radius: 12px;
+    border: 2px solid #38598B;
+    background: #E7EAF6;
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.25);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tour-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Tour kaart taal titel */
+.tour-language {
+    font-size: 20px;
+    font-weight: 600;
+    color: #113F67;
+}
+
+/* Tour kaart tekst */
+.tour-card-info p {
+    margin: 4px 0;
+}
+
+.tour-card-info ul {
+    margin: 4px 0;
+    padding-left: 20px; 
+}
+
+.tour-card-info li {
+    margin: 2px 0; 
+}
+
+
+/* Tour kaart knop */
+.tour-card-btn {
+    width: 180px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: #38598B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.tour-card-btn:hover {
+    background-color: #113F67;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: white;
+}
+
+.tour-card-btn:active {
+    background-color: #092946;
+    color: white;
+}

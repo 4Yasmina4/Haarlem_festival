@@ -1,0 +1,84 @@
+/* navbar */
+.header, #footer {
+    background-color: #FFCCCC;
+}
+.home-nav{
+    border-radius: 10px;
+    background-color: #911F27;
+    color: white;
+}
+.navbar .nav-link.home-nav:hover{
+    background-color: #CA3F3F;
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #911F27;
+}
+.vr{
+    width: 2px;
+    height: 48px;
+}
+.navbar-collapse {
+    background-color: #FFCCCC;
+}
+/* header */
+.header-hero {
+    width: 100%;
+    background-color: #911F27;
+}
+.header-line {
+    display: block;
+    width: 400px;
+    height: 1.5px;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+/* Hero image */
+.hero-images img{
+    width: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 300ms;
+}
+.hero-images img.active{
+    opacity: 1;
+}
+/* text color */
+h2{
+    color: #911F27;
+}
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+/* Footer */
+.footer-top-bar {
+    background-color: #911F27;
+}
+
+/* social media icons */
+.social-icon {
+    background-color: #911F27;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #911F27;
+    color: inherit;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #911F27;
+    text-decoration: underline;
+    text-decoration-color: #911F27;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+#phoneNumber {
+    text-decoration: none;
+}

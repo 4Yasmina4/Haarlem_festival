@@ -1,0 +1,7 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "stripe/stripe-php": "^19.4",
+        "chillerlan/php-qrcode": "^6.0"
+    }
+}

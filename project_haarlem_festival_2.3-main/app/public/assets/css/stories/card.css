@@ -1,0 +1,183 @@
+/* landingpage act cards */
+.act-card{
+    background-color: #F5EDF7;
+    border: 2px solid #3B2961;
+}
+.act-text{
+    color: black;
+}
+.event-card-img {
+    height: 292px;
+    width: 100%;
+    object-fit: cover;
+}
+/* read more button */
+.read-more-btn{
+    font-size: 23px;
+}
+.read-more-btn {
+    background: #715DA6;
+    border-radius: 8px;
+    white-space: nowrap;
+    max-width: fit-content;
+    height: auto;
+    color: white;
+}
+.act-card:hover .read-more-btn {
+    background: white;
+    border: 1.2px solid #3B2961;
+    color: #715DA6;
+}
+.act-card:hover .read-more-btn i{
+    color: #715DA6;
+}
+/* card slider colors */
+.stories-slider .slider-prev, .stories-slider .slider-next {
+    background-color: #715DA6;
+    border: 2px solid #715DA6;
+    opacity: 70%;
+}
+.stories-slider .slider-prev i, .stories-slider .slider-next i {
+    color: white;
+}
+.stories-slider .slider-prev:hover, .stories-slider .slider-next:hover {
+    background-color: #715DA6;
+    border-color: #715DA6;
+    opacity: 100%;
+}
+.stories-slider .slider-dot {
+    background-color: #A388C8;
+}
+.stories-slider .slider-dot.active {
+    background-color: #3B2961;
+}
+.stories-slider {
+    padding: 0 100px;
+}
+
+/* Explore section */
+.explore-section{
+     background: linear-gradient(
+        to right,
+        #A388C8 0%,     
+        #F5EDF7 50%,    
+        #A388C8 100%    
+    );
+    padding: 60px 0;
+    width: 100%;
+}
+/* history card explore section */
+.history-explore-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 398px;
+    height: 480px;
+    padding-bottom: 4px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border: none; 
+    background: none; 
+}
+.card-default,
+.card-hover {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.3s ease;
+}
+.card-default {
+    opacity: 1;
+    z-index: 2;
+}
+.card-hover {
+    opacity: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.default-btn{
+    background-color: #715DA6;
+    border: 1px solid #715DA6;
+    color: white;
+}
+.card-btn-wrapper {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content; 
+}
+/* hover effect cards*/
+.history-explore-card:hover .card-default {
+    opacity: 30%;
+    z-index: 1;
+}
+.history-explore-card:hover .card-hover {
+    background-color: black;
+    opacity: 70%;
+    z-index: 2;
+}
+.card-hover .hover-btn {
+    background-color: white;
+    border: 2px solid #715DA6;
+    color: #715DA6;
+}
+.default-btn:hover{
+    opacity: 0;
+}
+.card-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Prices sectie */
+.prices-section {
+    padding: 60px 20px;
+}
+.prices-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+.price-card {
+    background: linear-gradient(180deg, var(--lavender-mist, #F5EDF7) 0%, var(--Thistle-2, #C4B6D0) 100%);
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1;
+    max-width: 550px;
+}
+.price-card h3 {
+    color: #3B2961;
+    margin-bottom: 15px;
+    font-size: 34px;
+    text-align: center;
+}
+.price-card li {
+    margin-bottom: 5px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .explore-cards,
+    .prices-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .explore-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

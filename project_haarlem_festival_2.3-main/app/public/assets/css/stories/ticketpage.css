@@ -1,0 +1,142 @@
+/* Tickets info tekst  */
+.tickets-info-section {
+    background: linear-gradient(to right, 
+        #A388C8 0%,
+        #A388C8 15%,
+
+        #DCC5ED 15%,
+        #DCC5ED 20%,
+
+        white 20%,
+        white 80%,
+
+        #DCC5ED 80%,
+        #DCC5ED 85%,
+
+        #A388C8 85%,
+        #A388C8 100%
+    );
+    border-top: 1.5px solid black;
+    border-bottom: 1.5px solid black;
+}
+.tickets-info-wrapper {
+    max-width: 900px;
+}
+
+/* koop ticket sectie */
+.ticket-wrapper {
+    max-width: 1000px;;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1.5px solid #3B2961;
+    background: white;
+}
+.ticket-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #3B2961;
+}
+
+/* info ticket kaart */
+.ticket-card {
+    width: 480px;
+    background: #ede8f5;
+    border: 1px solid #3B2961;
+    border-radius: 5px;
+    padding: 29px;
+}
+.ticket-name {
+    font-size: 27px;
+    font-weight: 600;
+    color: #3B2961;
+}
+
+/* tijd en taal */
+.ticket-details {
+    display: flex;
+    gap: 90px;
+}
+.ticket-details-item {
+    display: flex;
+    align-items: center;  
+    gap: 0.4rem;
+    font-size: 25px;
+}
+.ticket-details-item i {
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* hoeveelheid ticket knop*/
+.ticket-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ticket-quantity-label {
+    display: block;
+}
+.ticket-quantity-controls {
+    display: flex;
+    align-items: center;
+}
+.ticket-quantity-controls button {
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid #715DA6;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ticket-quantity-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+.quantity-count {
+    min-width: 40px;
+    text-align: center;
+    font-size: 22px;
+    background: #3B2961;
+    color: white;
+    padding: 4px 7px;
+}
+/* prijs per ticket */
+.ticket-price {
+    text-align: right;
+    margin: 0 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ticket-price p {
+    margin: 0;
+}
+.ticket-amount{
+    font-size: 22px;
+}
+
+/* totale prijs */
+.ticket-total {
+    padding: 20px 0;
+    border-top: 1px solid #C4B6D0;
+    border-bottom: 1px solid #C4B6D0;
+    font-size: 1rem;
+}
+
+/* shopping cart knop */
+.shopping-cart-btn {
+    background: #3B2961;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.shopping-cart-btn:hover {
+    background: #715DA6;
+}

@@ -1,0 +1,163 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+}
+
+.header, #footer {
+    background-color: #FFCCCC;
+}
+
+.footer-top-bar {
+    background-color: #911F27;
+}
+
+.social-icon {
+    background-color: #911F27;
+}
+
+/* Footer */
+.footer-top-wrapper {
+    background-color: transparent;
+}
+
+.footer-top-bar {
+    height: 40px;
+    background-color: #911F27;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* social media icons */
+.social-icon {
+    transition: none;
+    width: 45px;
+    height: 45px;
+    background-color: #911F27;
+    font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+    background-color: transparent;
+}
+
+.footer-links a:hover .social-icon {
+    background-color: #911F27;
+    color: inherit;
+}
+
+.social-link-text {
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover .social-link-text  {
+    color: #911F27;
+    text-decoration: underline;
+    text-decoration-color: #911F27;
+}
+
+#social-container {
+    padding-left: 0px;
+}
+
+#contact-container {
+    transform: translateX(6rem);
+}
+
+#phoneNumber {
+    text-decoration: none;
+}
+
+/* checkout page css */
+main{
+    background-color: #911F27;
+
+}
+
+h4{
+    font-weight: 600;
+}
+
+#title {
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+#infoDisplay {
+    background-color: white;
+    width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-width: 0;
+    border-left: 50px ;
+    border-right: 50px;
+    border-style: solid;
+    border-color: #FFCCCC;
+    padding: 20px;
+}
+
+#payButton{
+    margin-top: 20px;
+    display: flex;
+    width: 250px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    background: #367096;
+    font-weight: 500;
+    color: #FFF;
+    border-width: 0;
+    border-radius: 8px;
+}
+
+#backButton {
+    display: flex;
+    width: 250px;
+    height: 70px;
+    justify-content: center;
+    align-items: center;
+    background: rgb(160, 160, 160);
+    font-weight: 500;
+    color: black;
+    border-width: 0;
+    border-radius: 8px;
+    margin-top: 20px;
+
+    text-decoration: none;   
+    cursor: pointer;        
+}
+
+#payButton:hover{
+    border-width: 2px;
+    background-color: white;
+    color: #367096;
+    border-color: black;
+    border-style: solid;
+}
+
+#backButton:hover{
+    border-width: 2px;
+    background-color: white;
+    color: black;
+    border-color: black;
+    border-style: solid;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 20px 10px;
+}
+
+.navbar .shopping-nav{
+    border-radius: 10px;
+    background-color: #911F27;
+    color: white;
+}
+
+.navbar .shopping-nav:hover{
+    background-color: rgb(184, 91, 97);
+    color: white;
+}
+.navbar .nav-link:hover {
+    --bs-nav-link-hover-color: #911F27;
+}

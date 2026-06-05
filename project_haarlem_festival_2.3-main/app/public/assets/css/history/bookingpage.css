@@ -1,0 +1,219 @@
+.booking-intro-section {
+    background-color: #E7EAF6;
+    width: 100%;
+    padding: 60px 85px;
+}
+
+.booking-location-section {
+    background-color: #E7EAF6;
+    width: 100%;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.booking-intro-title {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.booking-intro-text {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0;
+}
+
+/* Book now knop */
+.booking-btn {
+    width: 224px;
+    height: 70px;
+    border-radius: 8px;
+    background-color: #38598B;
+    color: white;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.booking-btn:hover {
+    background-color: #113F67;
+    color: white;
+    text-decoration: underline;
+}
+
+.booking-btn:active {
+    background-color: #092946;
+    color: white;
+}
+
+.ticket-reservation-section {
+    background-color: white;
+    width: 100%;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    border-top: 2px solid #38598B;
+}
+
+.ticket-reservation-title, .booking-location-title {
+    font-family: 'Koulen', Arial, Helvetica, sans-serif;
+    color: #113F67;
+    font-size: 48px;
+    margin-left: 85px;
+}
+
+/* Booking info kaart */
+.booking-info-card {
+    width: 680px;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    background-color: #A6B1E1;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.booking-info-card-sm {
+    height: 297px;
+}
+
+.booking-info-card-md {
+    height: 377px;
+}
+
+.booking-info-card-lg {
+    height: 493px;
+}
+
+.booking-info-card-inner {
+    width: 620px;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    background-color: #E7EAF6;
+    padding: 24px;
+}
+
+.booking-info-card-inner-sm {
+    height: 237px;
+}
+
+.booking-info-card-inner-md {
+    height: 317px;
+}
+
+.booking-info-card-inner-lg {
+    height: 433px;
+}
+
+.booking-info-card-title {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    color: black;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.booking-info-card-line {
+    width: 577px;
+    height: 3px;
+    background-color: #A6B1E1;
+    border: none;
+    margin-bottom: 12px;
+    opacity: 1;
+}
+
+.booking-info-card-list {
+    list-style: disc;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+.booking-info-card-list li {
+    margin-bottom: 4px;
+}
+
+.booking-info-card-text p {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.booking-cards-container {
+    padding: 0 85px;
+}
+
+/* Locatie kaart */
+.booking-location-card {
+    width: 408px;
+    height: 297px;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    background-color: #A6B1E1;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.booking-location-card-inner {
+    width: 348px;
+    height: 237px;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    background-color: #E7EAF6;
+    padding: 24px;
+}
+
+.booking-location-card-title {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    color: black;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.booking-location-card-line {
+    width: 306px;
+    height: 3px;
+    background-color: #A6B1E1;
+    border: none;
+    margin-bottom: 12px;
+    opacity: 1;
+}
+
+/* Even rijen zijn de tijdsloten */
+.booking-info-card-text p:nth-child(even) {
+    margin-bottom: 22px;
+}
+
+/* Mapkaart start- en pauzeerplek */
+.monument-map-card {
+    width: 1200px;
+    height: 660px;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    background-color: #A6B1E1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 24px;
+}
+
+.monument-map-card-img {
+    width: 95%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid #113F67;
+    object-fit: cover;
+}
